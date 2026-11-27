@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0643-maximum-average-subarray-i) |
 | [0922-sort-array-by-parity-ii](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0922-sort-array-by-parity-ii) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [2460-apply-operations-to-an-array](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/2460-apply-operations-to-an-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/3882-minimum-xor-path-in-a-grid) |
