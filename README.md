@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0069-sqrtx) |
+| [0168-excel-sheet-column-title](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0342-power-of-four) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0125-valid-palindrome) |
+| [0168-excel-sheet-column-title](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0168-excel-sheet-column-title) |
 | [0290-word-pattern](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0290-word-pattern) |
 ## Array
 |  |
