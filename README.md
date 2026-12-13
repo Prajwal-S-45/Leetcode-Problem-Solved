@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0342-power-of-four) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [2460-apply-operations-to-an-array](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/2460-apply-operations-to-an-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Trie
 |  |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0011-container-with-most-water) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Database
 |  |
 | ------- |
@@ -99,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0217-contains-duplicate) |
 | [0922-sort-array-by-parity-ii](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0922-sort-array-by-parity-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
