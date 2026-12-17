@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0219-contains-duplicate-ii) |
 | [0290-word-pattern](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0290-word-pattern) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0283-move-zeroes) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0015-3sum) |
+| [0169-majority-element](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0217-contains-duplicate) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0628-maximum-product-of-three-numbers) |
 | [0922-sort-array-by-parity-ii](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0922-sort-array-by-parity-ii) |
@@ -167,4 +170,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/3882-minimum-xor-path-in-a-grid) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Prajwal-S-45/Leetcode-Problem-Solved/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
