@@ -13,6 +13,9 @@ class Solution {
         }
         return candidate;
         */
+
+        /*
+        // Frequency Count
         Map<Integer, Integer> count = new HashMap<>();
         int majorityThreshold = nums.length / 2;
 
@@ -24,5 +27,9 @@ class Solution {
                 return num;
         }
         return -1;
+        */
+        Arrays.sort(nums);
+        return nums[nums.length / 2];
+
     }
 }
